@@ -10,5 +10,7 @@ RUN rm -rf /usr/share/nginx/html/*
 COPY . /usr/share/nginx/html
 
 
+
+
 #Deciren que puerto se va a exponer la aplicación
 EXPOSE 80
